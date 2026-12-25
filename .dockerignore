@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+logs/
+tmp_hf_cache/
+checkpoints/
+.venv/
+.git/
+*.tmp
